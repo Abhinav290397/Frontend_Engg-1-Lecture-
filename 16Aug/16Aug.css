@@ -1,0 +1,159 @@
+ /* *{
+    background-color: blue;
+}*/ /*this is to check wheather our html file is connected with css or not*/
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#example-1{
+    text-align:justify;
+    width:400px;
+    height:400px;
+    background-color:aqua;
+    margin:20px;
+    padding:20px;
+}
+#btn-1{
+    margin:30px;
+    padding:20px;
+}
+
+
+#example-2{
+    width:400px;
+    height:400px;
+    background-color: rgb(138, 97, 97);
+    margin:20px;
+    padding:20px;
+}
+#example-3{
+    width:400px;
+    height:400px;/*this height*/
+    background-color: rgb(65, 65, 138);
+    margin:20px;
+    padding:20px;
+    
+    box-sizing:border-box;/*by using this the dimension of box will not change even if written para come outside of box.(to prevent that we can remove hright from above)*/
+}
+
+#btn{
+    color:black;
+    background-color:aqua;
+    padding:10px;
+    border:node;
+}
+#btn:active{ /*It changes the color when we click it.*/
+    color:white;
+    background-color: black;
+}
+
+#div-1>div>h2{
+    background-color:greenyellow;
+}
+#div-1>h3{
+    background-color: coral;
+}
+
+ul>li:nth-child(even){
+    color:red;
+}
+
+/*DISPLAY Properties*/
+.box-1{
+    width: 200px;
+    height:200px;
+
+    /*display:inline;*//*This will make div element to behave like inline element(span).It will not create line break,If I add any inline element after it,It will allow it to come in same line*/
+    /*display:inline-block;*//*By using this the element will behave like both div and span which have ht. and width but allows the next element to come in the same line.*/
+    display:none;/*this will remove the div/span element and we/user are unable to see it.*/
+}
+
+.box-2{
+    width:200px;
+    height:200px;
+    
+}
+.line-1{
+    width:200px;
+    height:200px;
+    display:block;/*This will make span(inline) to behave like div(block)*/
+}
+.line-2{
+    width:200px;/*the width and ht. will not work for inline elements becoz it takes onlt a single line.*/
+    height:200px;
+}
+
+
+/*POSITION Properties*/
+.static-eg{
+    width:400px;
+    height:400px;
+    background-color: blueviolet;
+}
+
+.relative-eg{
+    width:200px;
+    height:200px;
+    background-color: rgb(15, 2, 27);
+    color: antiquewhite;
+    position:relative;
+    top:40px;
+    left:250px;
+    bottom: 20px;
+}
+
+.fixed-eg{ /*This will remain fixed on the screen even we scroll the screen*/
+    width:200px;
+    height:200px;
+    background-color: aqua;
+    position:fixed;
+    top:100px;
+    right:0px; /*we can change the position*/
+    /*top:10px;
+    left:10px;*/
+}
+
+.stickey-eg{ /*It will move upto a certain position but at a given distance(from top/bottom)it stops.(as specified below)*/
+    width:200px;
+    height:200px;
+    background-color: purple;
+    position:sticky;
+    top:100px;/*(Where we have to stop stikey)*/
+}
+
+.box{
+    width:400px;
+    height:400px;
+    background-color: greenyellow;
+    position:relative;/*if the position of this parent is not relative(and static)then the inner box search for grand parents and so on,and if not find that then it will move outside the parent box to given positions, And if the parent is relative then the inner box will move only inside the parent box in given positions.*/
+}
+.Absolute-eg1{
+    width:100px;
+    height:100px;
+    background-color: brown;
+    position:absolute/*static*/;
+    bottom:0px;
+    right:0px;
+}
+.Absolute-eg2{
+    width:20px;
+    height:20px;
+    background-color:antiquewhite;
+    position:absolute;
+    top:0px;
+    right:0px;
+}
+
+
+
+/*List Properties*/
+.my-list{
+    list-style-type: upper-alpha;
+    list-style-position: outside;
+    list-style-image: url("");
+}
+
+
+
+

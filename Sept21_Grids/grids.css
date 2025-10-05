@@ -1,0 +1,180 @@
+#car1{
+    background-color: red;
+    width: 600px;
+    display: grid;
+
+    /*1.Fixed sized columns*/
+    /*grid-template-columns: 200px 50px 20px 250px 10px;*/
+
+    /*2.Percentage wise columns*/
+    /*grid-template-columns: 25% 55% 10% 2%;*/
+
+    /*3.Fraction wise columns*/
+   /* grid-template-columns: 2fr 5fr 3fr 8fr 1fr;*/
+
+   /*4.auto  - It means the remaining whole space will automatically taken by other div.*/
+    grid-template-columns: 100px auto;
+}
+
+#grid-1{
+    background-color: red;
+    width: 50vw;
+    display: grid;
+
+    /*grid-template-columns: 100px 1fr 3fr;*/
+
+    /*5.minmax - In this the width ranges from min to max value.*/
+    /*grid-template-columns: 100px minmax(50px,250px) 100px;*/
+
+    /*6.reteat function - It repeats the no. of columns.*/
+    grid-template-columns: 100px 100px repeat(2,1fr) repeat(2,2fr);
+}
+#a{
+    background-color: blue;
+}
+#b{
+    background-color: greenyellow;
+}
+#c{
+    background-color: black;
+}
+#d{
+    background-color: aqua;
+}
+#e{
+    background-color:darkslategrey;
+}
+
+
+
+
+/*Rows*/
+#grid-2{
+    background-color: skyblue;
+    width: 50vw;
+    height: 50vh;
+    display: grid;
+    grid-template-columns: repeat(4,100px);
+
+    /*1.Fixed sized rows*/
+   /* grid-template-rows: 100px 100px 50px;*/
+
+    /*2.Percentage wise row*/
+    /*grid-template-rows: 10% 70% 20%;*/
+
+    /*3.Fraction wise rows*/
+    /*grid-template-rows: 3fr 2fr 1fr;*/
+
+    /*4.auto  - It means the remaining whole space will automatically taken by other div.*/
+    grid-template-rows: repeat(2,3fr) repeat(2,8fr);
+
+
+}
+#x{
+    background-color: blue;
+}
+#y{
+    background-color: greenyellow;
+}
+#z{
+    background-color: black;
+}
+#m{
+    background-color: aqua;
+}
+#n{
+    background-color:rgb(237, 177, 13);
+}
+#q{
+    background-color:maroon;
+}
+
+
+
+/*Start and end properties in grid*/
+
+#grid-3{
+    background-color: rgb(24, 26, 27);
+    width: 50vw;
+    height: 50vh;
+    display: grid;
+    grid-template-columns: repeat(4,100px);
+    grid-template-rows: repeat(3,100px);
+}
+
+#g{
+    background-color:crimson;
+    grid-column-start: 1;  /*this refers to the no. of lines not columns*/
+    grid-column-end: 3;
+
+}
+#h{
+    background-color: aqua;
+}
+#i{
+    background-color:orangered
+}
+#j{
+    background-color:rgb(34, 44, 54)
+}
+
+
+.parent{
+    margin: 100px;
+    width: 50vw;
+    height: 30px;
+    background-color: lightblue;
+}
+.child{
+    width:15%;
+    height: 100%;
+    background-color: blue;
+}
+
+
+
+
+
+
+.car{
+    width: 85vw;
+    margin: auto;
+    background-color: blue;
+}
+.disc{
+   white-space: nowrap;
+    overflow-x: scroll;
+}
+.disc>img{
+    margin: 10px;
+    display:inline-block;
+}
+::-webkit-scrollbar{
+    display: none;
+}
+
+
+
+.test{
+    height: 200px;
+    width: 200px;
+    background-color: greenyellow;
+    position: relative;
+    top: 50px;
+    left: 60px;
+}
+
+
+
+
+
+
+
+.test2{
+    background-color: blueviolet;
+    display: grid;
+    width: 1200px;
+    height: 500px;
+    grid-template-columns: repeat(3,340px);
+    grid-template-rows: repeat(2,200px);
+}

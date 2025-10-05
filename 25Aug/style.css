@@ -1,0 +1,198 @@
+/*TRANSITION*/
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.car{
+    background-color: black;
+    width: 200px;
+    height:200px;
+    /*syntax -> transition : properties  duration  timing function  delay*/             
+    transition: all 2s linear 0s; /*'all means transition will applied on all properties'*/
+}
+
+.car:hover{
+    height: 400px;
+    background-color:lime;  
+}
+
+
+.box{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+    transition: all 5s linear;
+}
+.box:hover{
+    width: 1000px;
+    background-color: aqua;
+}
+
+.box1{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+    transition: all 5s ease; /*ease->(ease-in,ease-out,ease-in-out)*/
+}
+.box1:hover:hover{
+    width: 1000px;
+    background-color: aqua;
+}
+
+
+.btn{
+    background-color: black;
+    border: none;
+    color:white;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition:all 0.05s linear;
+}
+.btn:active{
+    opacity: 0.3;/*Opacity is the degree to which content behind an element is hidden, and is the opposite of transparency*/
+}
+
+
+.box3{
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+    border:5px solid black;
+    transition:all 2s linear 2s;
+}
+.box3:hover{
+    border-color:red;
+}
+
+
+.box4{
+    background-color: black;
+    height: 100px;
+    width: 100px;
+    transition:width 4s linear,height 3s linear,background-color 10s ease;
+}
+.box4:hover{
+    width: 400px;
+    height: 400px;
+    background-color: greenyellow;
+}
+
+
+.txt{
+    color: aquamarine;
+    transition: color 2s ease;
+}
+.txt:hover{
+    color: rgb(0, 0, 0);
+}
+
+
+.box5{
+    background-color: pink;
+    width: 300px;
+    height: 300px;
+    margin: 20px;
+    box-shadow: 0px 0px 10px green;
+    transition:all 2s ease;
+}
+.box5:hover{
+    box-shadow: 0px 0px 60px green;
+}
+
+
+.box6{
+    background-color: red;
+    height: 300px;
+    width: 300px;
+    margin:20px;
+    transition:all 2s ease;
+}
+.box6:hover{
+    border-radius: 50%;
+}
+
+
+.box7{
+    background-color: darkslategrey;
+    height: 300px;
+    width: 300px;
+    margin:20px;
+    transition:all 2s ease;
+}
+.box7:hover{
+    border-radius: 50%;
+    background-color: coral;
+}
+
+
+.box8{
+    background-color:lightseagreen;
+    height: 300px;
+    width: 300px;
+    margin:20px;
+    transition:all 2s ease;
+}
+.box8:hover{
+    border-radius: 50%;
+    transform:rotate(90deg);
+}
+
+
+
+
+
+/*TRANSITION + TRANSFORM.*/
+
+.parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    margin:auto;
+}
+.bed{
+    background-color: darkgoldenrod;
+    border-top: 10px solid black;
+    height: 300px;
+    width: 300px;
+    transition: 2s all linear;
+   /* transform: translate(100px,100px);/*translate(x,y),this can be (-100,100),(-100,-100),(100,-100) or can be (50%,50%)*/
+   
+}
+.bed:hover{
+  /*1.*/  /*transform:translate(150px)*/ /*transform:translate(100px,100px);*/ /*transform: translate(20% ,20%);*/
+  
+  /*2.*/  /*transform: scale(2);*/ /*transform: scale(3,2);*/ /*transform: scaleX(3);*/ /*transform: scaleY(3);*/
+  
+  /*3.*/  /*transform: rotate(260deg);*/ /*transform: rotate(-105deg);*/
+            
+  /*Applying above 3 properties at same time. */
+  transform: translate(200px,200px) scale(1.5) rotate(-360deg);border-radius: 50%;
+}
+
+
+
+.parent1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    margin:auto;
+}
+.bed1{
+    background-color:purple;
+    height: 300px;
+    width: 300px;
+    transition: 2s all linear;
+}
+img{
+    height: 100%;
+    width: 100%;
+}
+.bed1:hover{
+    /*transform: rotateX(75deg);*/ /*transform: rotateY(-75deg);*/ /*transform: rotateZ(65deg);*/ /*it can be -ve to move in other direction*/ 
+    transform: rotate(360deg);
+    transform-origin: bottom left;
+}

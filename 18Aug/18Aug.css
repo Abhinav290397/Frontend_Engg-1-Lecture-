@@ -1,0 +1,46 @@
+/*Z-index*/
+.z-eg1,.z-eg2,.z-eg3{
+position:absolute;/*(z-index will not work only for static.)*/
+width:100px;
+height:100px;
+bottom:0px;
+right:0px;
+}
+.z-eg1{
+    background-color: blue;
+    height: 400px;
+    z-index: 0;
+}
+.z-eg2{
+    background-color: brown;
+    height: 300px;
+    z-index: 4;
+}
+.z-eg3{
+    background-color:aquamarine;
+    height: 200px;
+    z-index: 7;
+}
+
+/*Table Styling Properties.*/
+/*table td{     */                  /*child selector*//*table{},table,td{},table,tr{}*/
+  /*  border:1px solid red;
+}*/
+
+table{
+    border:1px solid red;
+    border-collapse:collapse;       /*It will remove the border bw 2 elements in same row.*/
+    border-radius :20px;
+}
+td{
+    border:1px solid blue;
+    padding:10px;
+    width:100px;
+    text-align:center;/*right,left*/
+    vertical-align: top;/*changes the position of data(in table) vertically.*/
+}
+.col{
+    width : 500px;
+    height:50px;
+    /*text-align:right;*/
+}

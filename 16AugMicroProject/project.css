@@ -1,0 +1,46 @@
+/* *{
+    background-color: aqua;
+}*/
+
+*{
+    margin:0px;
+    padding:0px; 
+}
+#eagle{
+    width:100vw;
+    height:40vh;
+   /* background-color: aqua;*/
+    text-align:center;
+    background-image: url("https://video-images.vice.com/articles/610a7c706de2b4009bf4168a/lede/1628179209216-new-project-16.jpeg?crop=1xw:1xh;center,center");
+    background-size: cover;
+    background-position: center;
+}
+#bird{
+    padding-top:30px;
+    color: azure;
+    font-size:50px;
+    text-shadow:2px 4px 5px black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#sparrow{
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-bottom:30px;
+}
+#parrot{
+    color:white;
+    background-color: orangered;
+    font-size:25px;
+    padding:10px;
+    text-transform:uppercase;
+    border-radius: 10px;
+    border:none;
+    margin-bottom:100px;
+    cursor:pointer;/*by usung this cursor changes to pointer (inside button)*/
+    
+}
+/*Pseudo-element selectors (it changes the appearance of button when a user hovers on the button.)*/
+#parrot:hover{
+    background-color: orange;
+    color:blue;
+}

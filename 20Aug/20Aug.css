@@ -1,0 +1,53 @@
+
+.container{
+    width:500px;
+    height:500px;
+    display:grid;
+    background-color: gray;
+
+    /*Columns*/
+    /*grid-template-columns: 1fr 2fr 3fr; /*100px 400px*/ /*20% 80%*/
+
+    /*grid-template-columns: 100px minmax(300px,1fr) 100px;/*100px 50px 10fr repeat(5, 1fr);   (this repeat means make 5 column of 1 fr width)*/
+    /*minmax(300px,1fr)...means the column can get min width of 300px and max width of 1fr.*/
+
+    /*Rows*/
+    grid-template-columns: repeat(3,100px);/*repeat(auto-fill,100px).It will automatically fills the whole space with couumns.*/
+    grid-template-rows: repeat(3,100px) 180px;/*100px 100px 100px 150px;*/ /*repeat(auto-fill,1fr)*/
+}
+.item-1{
+    background-color:aqua;
+}
+.item-2{
+    background-color:blue;
+} 
+.item-3{
+    background-color:red;
+}
+.item-4{
+    background-color:yellow;
+}
+
+/*grid-column-start, grid-column-end*/
+.contanar{
+    width:500px;
+    height:500px;
+    display:grid;
+    background-color: gray;
+    grid-template-columns: repeat(5,100px);
+    grid-template-rows: repeat(5,100px);
+}
+.Item-1{
+    background-color:black;
+    grid-column:2/5;   /*grid-column-start: 2; *grid-column-end: 5;*/
+    grid-row:1/4;   /*longer way to right this.* -> / /*grid-row-start: 1; grid-row-end: 4;*/
+}
+.Item-2{
+    background-color:purple;
+} 
+.Item-3{
+    background-color:orangered;
+}
+.Item-4{
+    background-color:maroon;
+}

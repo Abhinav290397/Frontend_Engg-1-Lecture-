@@ -1,0 +1,231 @@
+.car{
+    width:100px;
+    height: 200px;
+   /* animation:carbon 2s ease 0s infinite alternate;*/
+   animation:carbon 2s linear 0s infinite alternate;
+}
+@keyframes carbon{
+    0%{
+        background-color:indigo;
+    }
+    50%{
+        background-color: aqua;
+    }
+    75%{
+        background-color: indianred;
+    }
+    100%{
+        background-color:darkgreen;
+        width:800px;
+    }
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: brown;
+
+    /*syntax - animation: (keyframe Name, duration, timing Function, delay, iteration-Count, direction), animation-fill-mode, animation-play-state*/
+    animation: stark 12s ease 0s infinite alternate backwards running;   /*Direction - In alternate order goes like 1->2->3->4->3->2->1,in normal it goes like 1->2->3->4->1->2->3->4, in reverse 4->3->2->1->4->3->2->1*/
+}                                            /*animation-fill-mode -> It defines at which state the animation comes after ending.It will 'forward'i.e end state, 'backward'it is state before animation starts.*/
+                                          /*animation-play-state -> It controls that animation is running or paused.*/
+@keyframes stark{
+    0%{
+        background-color: black;
+    }
+    20%{
+        background-color: blue;
+    }
+    80%{
+        background-color: red;
+    }
+    100%{
+        background-color: greenyellow;
+    }
+}
+
+.Box{
+    position: relative; 
+    font-size: 30px;
+    animation: abcd 3s ease-out infinite alternate 0s forwards;
+}
+@keyframes abcd{
+    0%{
+        left:-800px;
+    }
+    100%{
+        left: 0px;
+    }
+}
+
+
+.box1{
+    width: 200px;
+    height: 200px;
+    background-image: radial-gradient(circle,blue,red);
+    border-radius: 50%;
+    animation:thor 2s ease 0s infinite alternate;
+}
+@keyframes thor{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+
+.box2{
+    width: 200px;
+    height: 200px;
+    background-image: radial-gradient(circle,blue,red);
+    border-radius: 50%;
+    animation:Andes 2s linear 0s infinite alternate;
+}
+@keyframes Andes{
+    0%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(1.5);
+    }
+}
+
+
+.loader{
+    border: 10px solid lightgray;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border-top: 10px solid black;
+
+    position:absolute;
+    left:40%;
+    top:40%;
+    margin:auto;
+    animation: air 1s linear infinite ;
+}
+@keyframes air{
+    0%{
+        transform:rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.siren{
+    height: 200px;
+    width: 300px;
+    border-radius: 40% 40% 0px 0px;
+    border: 5px solid black;
+    animation: mySiren 0.1s linear alternate infinite;
+}
+@keyframes mySiren{
+    0%{
+        background-color: red;
+    }
+    100%{
+        background-color: blue;
+    }
+}
+
+.ball{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: orangered;
+
+    position:absolute; /*To shift it to center*/
+    left:40%;
+    top:80%;
+    margin:auto;
+
+    animation: bouncing 1s ease 0s alternate infinite;
+}
+@keyframes bouncing{
+    100%{
+        height: 180px;
+        transform: translateY(300px);
+        box-shadow: 0px 50px 100px black;
+    }
+}
+
+
+.clock{
+    height: 500px;
+    width: 500px;
+    border: 10px solid black;
+    border-radius: 50%; 
+    position: relative;
+
+}
+img{
+    height: 100%;
+    width: 100%;
+    background-size:contain;
+    background-position: center;
+    border-radius: 50%; 
+}
+.hr-needle{
+    height: 150px;
+    width: 10px;
+    background-color:darkslateblue;
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform-origin: 50% 100%;
+    animation: needle 43200s linear 0s infinite;
+    border-radius: 50%;
+}
+.min-needle{
+    height: 210px;
+    width: 7px;
+    background-color: darkred;
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform-origin: 50% 100%;
+    animation: needle 3600s linear 0s infinite;
+    border-radius: 50%;
+}
+.sec-needle{
+    height: 250px;
+    width: 5px;
+    background-color:black;
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform-origin: 50% 100%;
+    animation: needle 60s steps(60,end) 0s infinite;
+    border-radius: 50%;
+}
+@keyframes needle{
+    0%{
+        transform: rotate(90deg);
+    }
+    100%{
+        transform: rotate(450deg);
+    }
+}
+
+
+.parent{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin:100px;
+}
+.loader-2{
+    height: 50px;
+    width: 50px;
+    border:5px solid gray;
+    border-top:5px solid black;
+    border-radius: 50%;
+    animation: aer 1s linear 0s infinite;
+}
+@keyframes aer{
+    100%{
+        transform: rotate(-360deg);
+    }
+}

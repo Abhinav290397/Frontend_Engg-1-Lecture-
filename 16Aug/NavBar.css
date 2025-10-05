@@ -1,0 +1,21 @@
+#para{
+    font-size: 30px;
+}
+
+.navBar{
+    background-color: black;
+    color: beige;
+    padding:10px;
+    position:sticky;
+    top:0px;
+}
+.navBar>h1{
+    display: inline-block;
+    width:1000px;
+}
+.navBar>a{
+    text-decoration:none;
+    color: rgb(245, 245, 242);
+    padding-left:30px;
+    padding-right:20px;
+}

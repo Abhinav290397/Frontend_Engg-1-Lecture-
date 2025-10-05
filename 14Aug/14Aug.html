@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./design.css"/> <!--way to link external css file with our html file.-->
+    <!--Link tag... <link rel = "stylesheet" href = "./filename"/> is used to linked css files of same folder-->
+    <!-- <link rel = "stylesheet" href = "../filename"/> is used to linked css files of different folders-->  
+    
+    <style> /*External css*/
+        h3{
+            background-color: darkolivegreen;
+            color: rgb(52, 233, 233);
+        }
+    </style>
+</head>
+
+<body>
+    
+     <!--What is css? ans- css is a language that describes how html elements should be displayed on the screen-->
+
+    <!--How to use html and css together ?
+    Introduction to inline,,internal and external css-->
+
+    <!--1.INLINE CSS -  we use style attribute to use Inline css. We write inline css only in out html file.(Basically we give inline css by just using style attribute.)-->
+    <p style = "background-color: aqua; padding:10px;color: whitesmoke;border-radius: 8px; ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi voluptate amet aperiam nostrum eum libero provident totam pariatur ratione corporis.</p>
+
+    <div style = "background-color: blueviolet;">
+        <h2 style = "background-color: aquamarine;color: blue;">INDIA</h2>
+        <p style = "background-color: coral;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum tempora in sit harum ut numquam iste ipsam voluptates officia veniam.</p>
+    </div>
+
+    <!--Advantages of Inline css-
+    1.It is quick to add.
+    2.It has highest priority.
+    Disadvantages-
+    1.It makes our html file messy.
+    2.No reusability.
+    3.No consistency and difficult to maintain.-->
+    
+
+    <!--2.INTERNAL CSS-
+    Internal css involves writting css inside the style tag which is inside the head tag.--> <!--refer in head-->
+
+    <h3>INDIA IS THE 5TH LARGEST ECONOMY IN THE WORLD.</h3> <!--refer above style tag.-->
+
+    <!--Advantages of Internal css
+    1.It is beneficial when u want to apply unique styles to a singhe html page.
+    2.reusability and maintainability.
+    Disadvantages-
+    1.we does not promote writing internal css in bigger projects.-->
+
+
+    <!--3.EXTERNAL CSS- In this we will use a separate css file to give css properties to any page.
+    -->
+    <div id = "hrx">
+        Abhinav Mathur
+    </div>
+    <h1>Abhinav Mathur</h1>
+    <h1>Abhinav Mathur</h1>
+    <h1>Abhinav Mathur</h1>
+
+
+    <!--4.css syntax and its structure.-->
+</body>
+</html>

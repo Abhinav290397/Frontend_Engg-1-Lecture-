@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!--FORMS -> Forms are used to collect the user input on the webpage-->
+
+    <form action="api.acciojob.com" method="get"></form>
+    <!-- action is an attribute , it is used to send/submit the form info./data to the given link/url.-->
+
+    <!--In method we can pass get or post.
+    1.get/GET - data is appended to url & send as a querey parameter,suitable for retrieving data.
+    2.post/POST - data is sent in the body of http requests.Suitable for sending large amount of data and often for sensitive info.-->
+
+
+    <form>
+        <input type="text" placeholder="first name" />
+        <!-- this input tag is called form control. Form Control -> It is the fancy name of input-->
+
+        <input type="text">
+        <input type="number">
+        <input type="password">
+        <input type="radio">
+        <input type="checkbox"> I agree to terms and conditions
+        <input type="color">
+        <input type="date">
+        <input type="range">
+    </form>
+
+    <br>
+         <!--FORMS -> Label tag and input tag -->
+    <form>
+        <label for = "fname">First Name</label><br>  <!--label is used to provide label for input tag.-->
+        <input type="text" id = "fname" name="first_name" placeholder="xyz"><br> 
+        <!--placeholder is an attribute that provides a hint that appears in the input feild  before the user enters a value.-->
+        <!--id attribute - id is the unique identification of a particular input tag.We cant give multiple ids to 1 input tag.-->
+        <!--for attribute of label tag has exactly the same value as that of id attribute of input tag.They are used to link label tag with input tag.-->
+        <!--name attribute - It defines the name for the input element which will be used in form submission.It is like key value pair refer below.-->
+        <!-- {
+            first_name : Abhinav(input given by user)
+            Ph.: 7229832722
+            pass_word : 0125879
+            e_mail : me.gmail.com
+        } -->
+
+        <label for = "pnum">Phone Number</label><br>
+        <input type="number" id = "pnum" name="Ph." placeholder="1235789"><br>
+
+        <labe for="psd">password</labe><br>
+        <input type="number" id = "psd" name="Pass_word" placeholder="0012100"><br>
+
+        <label for="eml" >email</label><br>
+        <input type="text" id = "eml" name="e_mail" placeholder="xyz.com"><br>
+
+        <label for = "feed_back">Feedback</label><br>
+        <textarea id = "feed_back" row = "10" cols = "35" name = "fdbk" placeholder="Add your feedback"></textarea><br> <!--Text area is used to write large texts.eg feedback etc.-->
+
+        <label for = "cars">Select the car brand</label><br>
+        <select id = "cars" >
+            <option>Audi</option>
+            <option>BMW</option>
+            <option>Mercedese</option>
+        </select> <br>
+
+        <button>Submit</button>
+
+    </form>
+</body>
+
+</html>
+

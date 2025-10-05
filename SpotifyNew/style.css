@@ -1,0 +1,106 @@
+*{
+    background-color:black
+}
+.sidebar{
+width: 371.80126953125px;
+height: 982px;
+top: 1px;
+background-color: brown;
+}
+.bottom-bar{
+width: 1728px;
+height: 112px;
+top: 983px;
+border: 1px;
+background-color: #282828;
+box-shadow: #282828;
+}
+
+.head{
+    display: flex;
+width: 202.5760955810547px;
+height: 60.525787353515625px;
+top: 39.2918701171875px;
+left: 35.8214111328125px;
+background-color: black;
+}
+img{
+    height: 50px;
+    height: 50px;
+    padding: 5px;
+}
+.app{
+    color: white;
+    font-size: 25px;
+    padding-bottom: 30px;
+}
+.head-2{
+ width: 347.09686279296875px;
+height: 170.4604034423828px;
+top: 138.109375px;
+left: 12.3521728515625px;
+border-radius: 6px;
+}
+.home{
+    display: flex;
+    width: 100%;
+    height: 50px;
+}
+.img-1{
+    width: 29.645282745361328px;
+height: 31.726957321166992px;
+top: 0.427734375px;
+}
+.hm{
+width: 62.9962272644043px;
+height: 30.880502700805664px;
+top: 152.93212890625px;
+left: 98.817626953125px;
+color: white;
+padding-bottom: 10px;
+}
+.srch{
+    display: flex;
+    width: 100%;
+    height: 50px;
+}
+.img-2{
+    width: 29.68482208251953px;
+height: 29.6848201751709px;
+top: -0.0386962890625px;
+left: -0.039794921875px;
+}
+.sh{
+    width: 72.87799072265625px;
+height: 30.880502700805664px;
+top: 214.693115234375px;
+left: 98.817626953125px;
+color: white;
+}
+
+.lib{
+    display: flex;
+    width: 100%;
+    height: 50px;
+}
+.l{
+    width: 24.70110321044922px;
+height: 22.410079956054688px;
+top: 280.1597900390625px;
+left: 41.99749755859375px;
+}
+.li{
+    width: 122.28678894042969px;
+height: 30.880502700805664px;
+top: 276.4541015625px;
+left: 98.817626953125px;
+color: white;
+}
+
+
+
+.car{
+    width: 85vw;
+    margin: auto;
+    background-color: blue;
+}

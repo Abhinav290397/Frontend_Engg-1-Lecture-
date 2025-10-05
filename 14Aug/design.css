@@ -1,0 +1,26 @@
+/*CSS SYNTAX*/
+/*Selector - selectors are used to select/access a particular html element.It could be <h1> <p> <div> tags.*/
+/*selector{
+    property:value;
+    property:value;
+    property:value;
+    property:value;
+    property:value;
+}*/
+
+#hrx{ /*To access id attribute we use #. While to access class we use "."*/
+    width:100px;
+    height: 100px;
+    background-color: aqua;
+    color: black;
+    padding: 20px;
+    border-radius:10px;
+    background-position: center;
+    align-items: center;
+}
+
+h1{
+    background-color: slategrey;
+    color: white;
+    border-radius: 10px;
+}

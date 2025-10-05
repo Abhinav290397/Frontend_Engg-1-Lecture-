@@ -1,0 +1,70 @@
+/*selector{
+    property : value;
+    property : value;
+    property : value;
+    property : value;
+    property : value;
+
+}
+/*This css file is linked with second.html file*/
+
+/*selector are used to select the html elements.It could be <h1>,<p>,<div> tags.
+ {..} -> it is the declaration block*/
+ /* *{
+    background-color:blueviolet /*just for checking that our html page conected with css or not
+ }*/
+
+ /*Types of selectors
+ 1.Universal Selector- It applies on all the elements of css equally*/
+*{
+    color : brown;
+}
+
+
+/*2.Type Selector - It will applied only on the selected elements of html pages.*/
+h1{
+    background-color : chartreuse;
+    color : black;
+}
+div{
+    background-color : cornflowerblue;
+}
+
+
+/*3.class Selector- It is used to give same css to multiple elements of html page at same time.*/
+.blog{
+    background-color:brown;
+    color:bisque;
+}
+.card{   /*we acces the class by using the '.'*/
+    background-color: blanchedalmond;
+}
+.card-heading{
+    background-color:rebeccapurple;
+    color:goldenrod;
+}
+.car-body{
+    background-color:fuchsia;
+    color:mediumseagreen;
+}
+
+
+/*4.Id Selector - It is used to give unique css to elements of html*/
+#my-card{   /*we acces id by using hash'#'*/
+    width : 100px;
+    height : 100px;
+    background-color:brown;
+    color:blanchedalmond;
+}
+
+
+/*5.Attribure Selector -This selector is used to access elements using attributes. */
+[type = "text"]{
+    background-color:yellow;
+}
+[type = "number"]{
+    background-color: bisque;
+}
+
+
+

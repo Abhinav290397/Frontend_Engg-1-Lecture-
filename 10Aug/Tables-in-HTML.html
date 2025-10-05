@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <!--TABLES - html-tables are a way to organise and present tabular data on a web page.It allows us to store info. in form of rows and cols.-->
+     <table>         <!--using table tag we created the table-->
+        <tr>                      <!--creating the row inside table using tr tag-->
+            <th>Requirement</th>  <!--creating heading using th tag-->
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Name</td>            <!--td tag stands for table data used to store data in row.-->
+            <td>ABHINAV MATHUR</td>
+        </tr>
+        <tr>
+            <td>Education</td>
+            <td>ENGINEERING</td>
+        </tr>
+    </table>
+
+
+    <table border = "1"> <!--Border is basically used to given the border to the tables.-->
+        <caption>Student Description Table</caption> <!-- Caption tag adds title/description to the table-->
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Roll Number</th>
+            <th>Class</th>
+        </tr>
+        <tr>
+            <td>Abhinav Mathur</td>
+            <td>25</td>
+            <td>1614340003</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>Anjali Mathur</td>
+            <td>42</td>
+            <td>000001</td>
+            <td>BA</td>
+        </tr>
+        <tr>
+            <td>Sunil Mathur</td>
+            <td>48</td>
+            <td>0000002</td>
+            <td>LLb</td>
+        </tr>
+        <tr>
+            <td colspan = "4">THE END</td> <!--Colspan is used to merge the columns. colspan = "3" means merge 3 columns.-->
+        </tr>
+    </table>
+
+
+    <table border = "1">
+        <caption>GST BILL</caption>
+        <tr>
+            <th>Product Name</th>
+            <th>S.no.</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Apple i-phone-14</td>
+            <td>112476</td>
+            <td>5</td>
+            <td>600000</td>
+        </tr>
+        <tr>
+            <td>Samsung s23 Ultra</td>
+            <td>774583</td>
+            <td>3</td>
+            <td>400000</td>
+        </tr>
+        <tr>
+            <td>Poco X-5 pro</td>
+            <td>7710</td>
+            <td>3</td>
+            <td>60000</td>
+        </tr>
+        <tr>
+            <td colspan = "3">Total Pr1ce</td>
+            <td colspan = "1">1060000</td>
+        </tr>
+    </table>
+
+
+    <table border = "1">
+        <caption>Bill</caption>
+        <thead>     <!--this contains the heading details of the table-->
+            <tr>
+                <th>Product Name</th>
+                <th>S.no.</th>
+                <th>Quantity</th>
+                <th>Price</th>
+            </tr> 
+        </thead>
+        <tbody>   <!--It wraps the whole content , all rows and their detail-->
+            <tr>
+                <td>i-pad</td>
+                <td>112476</td>
+                <td>5</td>
+                <td>$500</td>
+            </tr>
+            <tr>
+                <td>i-watch</td>
+                <td>774583</td>
+                <td rowspan = "2">3</td> <!--Rowspan is used to merge the rows. rowspan = "2" means merge 2 rows.-->
+                <td>$400</td>
+            </tr>
+            <tr>
+                <td>i-glass</td>
+                <td>7710</td>
+                <td>$600</td>
+            </tr>
+        </tbody>
+        <tfoot>     <!--It contains the  table footer.-->
+            <tr>
+                <td colspan = "3">Total Pr1ce</td>
+                <td colspan = "1">1060000</td>
+            </tr>
+        </tfoot>
+    </table>
+
+
+    <table border = "1">
+        <tr>
+            <th>Name</th>
+            <th>age</th>
+            <th>Class</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Ram</td>
+            <td rowspan="2" colspan="2">25</td>
+            <td>95</td>
+        </tr>
+        <tr>
+            <td>Sham</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td colspan = "4">total</td>
+        </tr>
+    </table>
+</body>
+</html>
